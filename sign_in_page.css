@@ -1,0 +1,428 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+}
+
+.hero-section {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      background: url(assets/images/sign_in_page_bg-image.jpg);
+      background-position: center center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      position: relative;
+      overflow: hidden;
+}
+
+.black-shade-div {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background-color: rgba(0, 0, 0, 0.571);
+}
+
+.content {
+      display: flex;
+      height: fit-content;
+      background-color: rgba(0, 0, 0, 0.571);
+      justify-content: center;
+      width: 100%;
+}
+
+.header {
+      /* background-color: rebeccapurple; */
+      width: 80%;
+      height: fit-content;
+      padding: 25px;
+}
+
+.navbar {
+      inset: 0;
+      /* background-color: blue; */
+}
+
+.logo {
+      width: 150px;
+      height: fit-content;
+      display: flex;
+}
+
+.logo svg {
+      width: 150px;
+      position: relative;
+      z-index: 100;
+      fill: #E50914;
+}
+
+.container {
+      display: flex;
+      margin-top: 25px;
+      justify-content: center;
+}
+
+.sign-in-box {
+      display: flex;
+      flex-direction: column;
+      width: 450px;
+      background-color: rgba(0, 0, 0, 0.672);
+      color: white;
+      padding: 60px 60px 70px;
+      border-radius: 5px;
+}
+
+#sign-in-heading {
+      margin-top: -10px;
+}
+
+.account-find-error {
+      display: none;
+      flex-direction: column;
+      flex-grow: 1;
+      padding: 20px;
+      background-color: rgb(216, 157, 49);
+      color: black;
+      border-radius: 4px;
+      margin: 30px 0 10px;
+}
+
+.form {
+      display: flex;
+      flex-direction: column;
+}
+
+.input-area {
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      gap: 15px;
+      margin-top: 30px;
+}
+
+.box-layout {
+      background-color: rgba(22, 22, 22, 0.75);
+      position: relative;
+      height: 55px;
+      cursor: text;
+      border-radius: 5px;
+      border: 1px solid rgba(255, 255, 255, 0.377);
+}
+
+.box-layout:focus-within {
+      box-shadow: 0px 0px 0px 1px black,
+            0px 0px 0px 1px transparent,
+            0px 0px 0px 2.5px white;
+}
+
+.box-layout input {
+      background-color: transparent;
+      position: absolute;
+      inset: 24px 16px 8px;
+      font-size: 16px;
+      outline: none;
+      border: none;
+      caret-color: white;
+      color: white;
+}
+
+.error-msg {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      font-size: 13px;
+      margin-top: 10px;
+      color: rgb(235, 57, 66);
+}
+
+.wrong-info-border {
+      border: .03px solid rgb(235, 57, 66);
+}
+
+.error-msg .cross-icon {
+      font-size: 20px;
+}
+
+.absolute {
+      position: absolute;
+      top: 35%;
+      left: 16px;
+}
+
+#get-password {
+      padding-right: 20px;
+}
+
+.placeholder {
+      color: rgb(170, 168, 168);
+      cursor: text;
+      transition: translate .3s ease;
+      transform: translate(0px, 0px);
+      transition: transform .3s, font-size .3s;
+}
+
+.move-placeholder {
+      transform: translate(0px, -12px) !important;
+      font-size: 12px !important;
+}
+
+#eye-icon {
+      visibility: hidden;
+      position: absolute;
+      top: 20%;
+      right: 10px;
+      z-index: 1000;
+      padding: 8px;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: background-color .2s;
+}
+
+#eye-icon:hover {
+      background-color: rgba(92, 92, 92, 0.592);
+      cursor: pointer;
+}
+
+.buttons {
+      display: flex;
+      flex-direction: column;
+      margin-top: 15px;
+      gap: 15px;
+      transition: all .4s;
+}
+
+.buttons:hover {
+      backdrop-filter: opacity(0);
+}
+
+.btn-layout {
+      background-color: #E50914;
+      outline: none;
+      border: none;
+      border-radius: 5px;
+      height: 40px;
+      font-size: 17px;
+      font-weight: bold;
+      color: white;
+      width: 100%;
+      cursor: pointer;
+}
+
+.buttons p {
+      text-align: center;
+      color: rgb(210, 210, 210);
+}
+
+#sign-in-code-btn {
+      background-color: rgba(255, 255, 255, 0.201);
+}
+
+a#forget-password {
+      text-align: center;
+      margin-top: 25px;
+      color: white;
+}
+
+label#remember-me,
+label#remember-me input {
+      cursor: pointer;
+      user-select: none;
+}
+
+label#remember-me input[type="checkbox"] {
+      accent-color: white;
+      transform: scale(1.4);
+      margin-top: 20px;
+      margin-right: 5px;
+}
+
+.lower-layout-content {
+      display: flex;
+      flex-direction: column;
+      
+}
+
+.lower-layout-content > #sign-up-div{
+      color: rgb(191, 191, 191);
+      margin-top: 25px;
+}
+
+#sign-up-div > span > a {
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+}
+
+#sign-up-div > span > a:hover {
+      text-decoration: underline 1.5px white;
+}
+
+.lower-layout-content > .extra-info {
+      margin-top: 30px;
+      color: rgb(142, 142, 142);
+      font-size: 13px;
+}
+
+.extra-info > #learn-more-btn {
+      margin-top: 15px;
+      text-decoration: 1px underline rgb(68, 142, 244);
+      color: rgb(68, 142, 244);
+      cursor: pointer;
+}
+
+.extra-info > #hidden-info {
+      /* visibility: hidden; */
+      display: none;
+      margin-top: 10px;
+}
+
+#hidden-info > a {
+      color: rgb(68, 142, 244);
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0px 1000px transparent inset !important; /* your bg color */
+  -webkit-text-fill-color: white !important; 
+  color: white;
+  transition: background-color 99999s ease-in-out 0s, color 99999s; 
+}
+
+footer {
+      background-color: rgb(22, 22, 22);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-top: 1px solid rgb(35, 35, 35);
+      padding: 65px 0;
+      overflow: hidden;
+}
+
+.footer-container {
+      display: flex;
+      flex-direction: column;
+      /* background-color: lightcoral; */
+      width: 80%;
+}
+
+#ques-call, #ques-call a {
+      color: rgba(255, 255, 255, 0.7);
+      text-decoration: none;
+      font-size: 16px;
+}
+
+.footer-links {
+      display: grid;
+      list-style-type: none;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px 0px;
+      margin-top: 20px;
+}
+
+.footer-links > li > a {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 14px;
+}
+
+.dropdown {
+      display: flex ;
+      background-color: #11111180;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 4px;
+      position: relative;
+      gap: 10px;
+      height: 35px;
+      justify-content: center;
+      align-items: center;
+      font-size: 15px;
+      font-family: sans-serif;
+      border: .03em solid rgba(255, 255, 255, 0.621);
+      align-self: flex-start;
+      margin-top: 30px;
+}
+
+.dropdown:focus-within {
+      box-shadow: 0px 0px 0px .03em white,
+                  0px 0px 0px 2px black,
+                  0px 0px 0px 4px white;
+}
+
+.down-arrow-icon {
+      justify-self: center;
+      align-self: center;
+      font-size: 12px;
+}
+
+.lang-selet-tag {
+      opacity: 1;
+      position: absolute;
+      inset: 0;
+      background-color: transparent;
+      color: transparent;
+      border-radius: 50%;
+      outline: none;
+      border: none;
+}
+
+.dropdown option {
+      color: black;
+      text-align: center;
+      font-size: 17px;
+      font-family: sans-serif;
+}
+
+.selected-lang {
+      width: 50px ;
+      font-family: sans-serif;
+}
+
+
+/* ---------- responsive section ---------- */
+
+@media (max-width: 1280px) {
+      .header {
+            width: 100%;
+      }
+      
+      .footer-container {
+            width: 100%;
+      }
+
+      footer {
+            padding: 40px 30px;
+      }
+}
+
+@media (max-width: 960px) {
+      .logo svg {
+            width: 90px;
+      }
+}
+
+@media (max-width: 600px) {
+      .hero-section {
+            background: none;
+            background-color: black;
+      }
+
+      .sign-in-box {
+            padding: 0px;
+      }
+
+      #sign-in {
+            margin: 0;
+      }
+
+      input[type="checkbox"] {
+            accent-color: rgb(70, 70, 70) !important;
+      }
+
+      .footer-links {
+            grid-template-columns: 1fr 1fr;
+      }
+}
